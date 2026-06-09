@@ -1,0 +1,10 @@
+# .stunt.yml — stunt-double configuration
+#
+# stunt-double is an x86_64 offload harness that lets you run x86-64
+# binaries in CI/CD pipelines or local dev without native emulation.
+#
+# For full documentation: https://github.com/SuperInstance/stunt-double
+#
+# --- Stack-autodetected defaults ---
+test: "npm test"
+target: linux/amd64
