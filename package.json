@@ -1,0 +1,10 @@
+{
+  "name": "test-onboard-app",
+  "version": "1.0.0",
+  "description": "A demo repo to test the onboard system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test.js"
+  }
+}
