@@ -6,5 +6,8 @@
   "scripts": {
     "start": "node index.js",
     "test": "node --test test.js"
+  },
+  "dependencies": {
+    "git-storage": "^1.0.0"
   }
 }
